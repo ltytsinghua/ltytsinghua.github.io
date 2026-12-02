@@ -12,7 +12,6 @@
 <ul>
 {% for e in entries limit: limit %}
   <li>
-    <span style="color:#888;font-size:0.85em;">{{ e.date | date: "%Y-%m-%d" }}</span> &nbsp;
     <a href="{{ base_path }}{% if zh == false and e.en_url %}{{ e.en_url }}{% else %}{{ e.url }}{% endif %}">{% if zh %}{{ e.title_zh | default: e.title }}{% else %}{{ e.title }}{% endif %}</a>
   </li>
 {% endfor %}
