@@ -4,7 +4,7 @@
 {% endcomment %}
 {% include base_path %}
 {% assign zh = false %}{% if page.lang == 'zh' %}{% assign zh = true %}{% endif %}
-{% assign entries = site.physics2ai | where_exp: "e", "e.draft != true" | sort: "date" | reverse %}
+{% assign entries = site.physics2ai | where_exp: "e", "e.draft != true" | where_exp: "e", "e.listed != false" | sort: "date" | reverse %}
 
 
 {% for s in site.data.physics2ai.sections %}
@@ -18,7 +18,7 @@
     {% for e in items %}
       <li style="margin:0.4em 0;">
         <span style="color:#888;font-size:0.85em;">{{ e.date | date: "%Y-%m-%d" }}</span> &nbsp;
-        <a href="{{ base_path }}{{ e.url }}">{% if zh %}{{ e.title_zh | default: e.title }}{% else %}{{ e.title }}{% endif %}</a>
+        <a href="{{ base_path }}{% if zh == false and e.en_url %}{{ e.en_url }}{% else %}{{ e.url }}{% endif %}">{% if zh %}{{ e.title_zh | default: e.title }}{% else %}{{ e.title }}{% endif %}</a>
         {% if zh and e.excerpt_zh %}<br><span style="font-size:0.85em;color:#666;">{{ e.excerpt_zh }}</span>{% elsif zh == false and e.excerpt %}<br><span style="font-size:0.85em;color:#666;">{{ e.excerpt | strip_html }}</span>{% endif %}
         {% if e.roadmap.size > 0 %}
         <ul style="list-style:none;padding-left:0.4em;margin:0.4em 0 0.2em;font-size:0.85em;">
