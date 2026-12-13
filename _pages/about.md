@@ -10,7 +10,7 @@ redirect_from:
   - /about.html
 ---
 
-I received my PhD in physics from Tsinghua University, where I studied condensed matter theory.
+I received my PhD in physics from Tsinghua University in December 2026, specializing in condensed matter theory.
 In 2027, I will join the [Chen-Ning Yang Institute for Advanced Study](https://www.ias.tsinghua.edu.cn/en/)
 at Tsinghua as a postdoctoral researcher.
 
