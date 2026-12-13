@@ -1,0 +1,88 @@
+---
+title: "Thermal Order by Disorder in the Classical Kagome Heisenberg Antiferromagnet I — Coplanar Selection and Octupolar Order"
+collection: publications
+category: preprints
+permalink: /publication/kagome-order-by-disorder-i/
+redirect_from:
+  - /publication/general-tn-frustrated-spin-ii-order-by-disorder
+lang: en
+lang_alt_url: /zh/publication/kagome-order-by-disorder-i/
+lang_alt_label: "中文"
+excerpt: 'Why do distant triangles choose the same spin plane? Our preliminary analysis of the classical kagome Heisenberg antiferromagnet gives saturated coplanar and octupolar order in the local zero-temperature limit. We also derive the statistical weights of the remaining three-colorings on finite periodic lattices.'
+excerpt_zh: '为什么相距任意远的三角形会选择同一个自旋平面？我们的初步结果表明，经典 kagome 海森堡反铁磁体在局部降温极限中具有饱和的共面序与八极序。我们还推导了有限周期系统中各个三着色基态的统计权重。<a href="/zh/publication/kagome-order-by-disorder-i/">中文研究说明</a>'
+date: 2026-12-13
+venue: 'In preparation'
+authors: '<b>Tong-Yu Lin</b> and Guang-Ming Zhang'
+role: 'First author'
+hide_meta: true
+---
+
+<p><small>13 December 2026 · Preliminary results · Proof pending verification</small></p>
+
+<p>On the two-dimensional kagome lattice, the three spins on each triangle must be 120° apart in a ground state. Neighboring triangles share only one spin. Their planes can tilt about that spin, leaving many noncoplanar states at the same energy. <strong>Why should distant triangles choose a common plane as the system cools?</strong></p>
+
+<p>In 1992, <a href="https://doi.org/10.1103/PhysRevLett.68.855">Chalker, Holdsworth and Shender</a> argued that coplanar states have an entropic advantage because they allow more low-energy fluctuations. In 2008, <a href="https://doi.org/10.1103/PhysRevB.78.094423">Zhitomirsky</a> studied how a spin octupole captures the orientation of the three spin directions in that plane. The challenge is to control the total weight of all competing configurations as the system grows. Counting soft modes around a few ground states alone cannot establish global selection.</p>
+
+<h2>What the fluctuations select</h2>
+
+<p>Our draft proof starts from the nearest-neighbor isotropic Heisenberg model in zero field. In the local zero-temperature limit of translation-invariant equilibrium states, <strong>all triangles share one plane and the same three spin directions</strong>. The plane and triad can rotate together from one sample to another.</p>
+
+<p>For a triangle \(f\) with cyclically ordered unit spins, the tensor \(Q_f\) measures its plane, while \(O_f\) resolves the orientation of the triad up to permutations. We use the symmetric traceless projection \(\mathrm{STF}\) and the convention \(S_4=S_1\).</p>
+
+<div style="overflow-x:auto;font-size:clamp(0.82rem,4vw,1em)">\[
+\begin{aligned}
+ n_f&=\frac{2}{3\sqrt{3}}\sum_{i=1}^{3} S_i\times S_{i+1},\\
+ Q_f&=n_fn_f^{\mathsf T}-\frac{|n_f|^2}{3}I,\\
+ O_f&=\frac13\,\mathrm{STF}\!\sum_{i=1}^{3} S_i^{\otimes 3}.
+\end{aligned}
+\]</div>
+
+<p>On a periodic sample of linear size \(L\) with \(N_\triangle\) triangles, we measure the mean squared norm of each spatially averaged tensor.</p>
+
+<div style="overflow-x:auto;font-size:clamp(0.82rem,4vw,1em)">\[
+m_A^2=\left\langle\left\|\frac{1}{N_\triangle}
+ \sum_f A_f\right\|^2\right\rangle,\quad A=Q,O.
+\]</div>
+
+<p>The order of the two limits matters.</p>
+
+<div style="overflow-x:auto;font-size:clamp(0.82rem,4vw,1em)">\[
+\begin{aligned}
+ \lim_{L\to\infty}\lim_{T\to 0^+}(m_Q^2,m_O^2)
+ &=\left(\tfrac23,\tfrac14\right),\\[4pt]
+ \lim_{T\to 0^+}\lim_{L\to\infty}(m_Q^2,m_O^2)
+ &=(0,0).
+\end{aligned}
+\]</div>
+
+<p>Taking the temperature to zero at fixed separations in the infinite system and then increasing the observation distance also gives the saturated values in the first line. At every fixed positive temperature, long-range orientational order is absent.</p>
+
+<h2>Which arrangements remain?</h2>
+
+<p>Label the three directions by colors. Each triangle contains all three colors, yet many spatial arrangements are possible. For a sufficiently large finite periodic lattice, we obtain the following effective partition function and coloring probabilities in the cooling limit, up to an overall normalization.</p>
+
+<div style="overflow-x:auto;font-size:clamp(0.82rem,4vw,1em)">\[
+\begin{aligned}
+ Z_{\mathrm{OBD}}&=\sum_{[c]} I_c,\\
+ I_c&=\int_{\mathcal V_c^0}e^{-W_c(v)}\,\mathrm d v,\\
+ \mathbb P_{0,L}([c])&=\frac{I_c}{Z_{\mathrm{OBD}}}.
+\end{aligned}
+\]</div>
+
+<p>Here \([c]\) runs over allowed colorings modulo a global permutation. The integral sums the out-of-plane fluctuations around a coloring after the in-plane fluctuations have been integrated out.</p>
+
+<details style="margin-bottom:1.25em">
+  <summary style="cursor:pointer;font-weight:600;margin-bottom:0.5em">Quartic energy and integration space</summary>
+  <p>Each kagome site \(i\) carries the in-plane unit vector \(d_{c_i}\) of its color and the tangent \(\tau_{c_i}\) obtained by a 90° rotation in the plane.</p>
+<div style="overflow-x:auto;font-size:clamp(0.82rem,4vw,1em)">\[
+\begin{aligned}
+ W_c(v)&=\frac12\min_{u\perp\mathbf 1}\sum_f |F_f|^2,\\
+ F_f&=\sum_{i\in f}\left(\tau_{c_i}u_i-\tfrac12 d_{c_i}v_i^2\right).
+\end{aligned}
+\]</div>
+  <p>The soft modes \(v\) sum to zero on each triangle. The space \(\mathcal V_c^0\) excludes the two global tilts \(v_i=a\cdot d_{c_i}\), \(a\in\mathbb R^2\), by orthogonality. The constraint on the in-plane angles \(u\) removes the common rotation.</p>
+</details>
+
+<p>Cooling first and then taking the thermodynamic limit also recovers a specific heat of \(11k_B/12\) per spin.</p>
+
+<p><strong>Part II.</strong> Do these weights select \(\sqrt{3}\times\sqrt{3}\) long-range magnetic order? This remains open.</p>

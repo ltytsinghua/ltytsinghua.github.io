@@ -1,0 +1,84 @@
+---
+layout: single
+title: "经典 kagome 海森堡反铁磁体的热涨落选序 I — 共面选择与八极序"
+permalink: /zh/publication/kagome-order-by-disorder-i/
+lang: zh
+locale: zh-CN
+lang_alt_url: /publication/kagome-order-by-disorder-i/
+lang_alt_label: "EN"
+excerpt: "从原始自旋模型出发，研究降温极限中的共面选择与八极序，并推导共面三着色基态的统计权重。"
+author_profile: true
+---
+
+<div lang="zh-CN">
+<p><strong>Tong-Yu Lin</strong> 和 Guang-Ming Zhang</p>
+<p><small>2026 年 12 月 13 日 · 研究进展 · 证明初稿待复核</small></p>
+
+<p>在二维 kagome 晶格的基态中，每个三角形上的三个自旋两两相隔 120°。相邻三角形只共享一个自旋，两个自旋平面可以绕这个共同方向相对转动，因而大量非共面构型也能达到最低能量。<strong>降温时，是什么让相距任意远的三角形也选择同一个平面？</strong></p>
+
+<p>1992 年，<a href="https://doi.org/10.1103/PhysRevLett.68.855">Chalker、Holdsworth 和 Shender</a> 提出，共面基态允许更多低能涨落，因此在低温下具有熵优势。2008 年，<a href="https://doi.org/10.1103/PhysRevB.78.094423">Zhitomirsky</a> 进一步用八极矩研究了平面内三个自旋方向的共同取向。难点在于，仅靠比较几种典型基态附近的涨落，无法确定系统增大时所有非共面构型合起来占多少统计权重。</p>
+
+<h2>热涨落选择了什么？</h2>
+
+<p>我们从零场、各向同性的最近邻海森堡模型出发，给出了全局共面选择的证明初稿。在平移不变平衡态的局部降温极限中，<strong>所有三角形共享同一平面、同一组三个自旋方向</strong>。不同样本的共同平面和三个方向可以整体转动。</p>
+
+<p>在三角形 \(f\) 上，\(Q_f\) 描述自旋所在的平面，\(O_f\) 进一步刻画平面内三个方向的共同取向，交换颜色不会改变它们。把三个单位自旋按环序编号，取 \(S_4=S_1\)，用 \(\mathrm{STF}\) 表示对称无迹投影。</p>
+
+<div style="overflow-x:auto;font-size:clamp(0.82rem,4vw,1em)">\[
+\begin{aligned}
+ n_f&=\frac{2}{3\sqrt{3}}\sum_{i=1}^{3} S_i\times S_{i+1},\\
+ Q_f&=n_fn_f^{\mathsf T}-\frac{|n_f|^2}{3}I,\\
+ O_f&=\frac13\,\mathrm{STF}\!\sum_{i=1}^{3} S_i^{\otimes 3}.
+\end{aligned}
+\]</div>
+
+<p>对边长为 \(L\)、含 \(N_\triangle\) 个三角形的周期系统，我们先对张量取空间平均，再测量其模平方的期望。</p>
+
+<div style="overflow-x:auto;font-size:clamp(0.82rem,4vw,1em)">\[
+m_A^2=\left\langle\left\|\frac{1}{N_\triangle}
+ \sum_f A_f\right\|^2\right\rangle,\quad A=Q,O.
+\]</div>
+
+<p>先降温和先取热力学极限，得到的结果不同。</p>
+
+<div style="overflow-x:auto;font-size:clamp(0.82rem,4vw,1em)">\[
+\begin{aligned}
+ \lim_{L\to\infty}\lim_{T\to 0^+}(m_Q^2,m_O^2)
+ &=\left(\tfrac23,\tfrac14\right),\\[4pt]
+ \lim_{T\to 0^+}\lim_{L\to\infty}(m_Q^2,m_O^2)
+ &=(0,0).
+\end{aligned}
+\]</div>
+
+<p>在无限系统中，先在固定距离上取降温极限，再把观测距离放大到无穷远，也得到第一行的饱和值。在任意固定正温下，共面关联和八极关联都没有长程序。</p>
+
+<h2>共面之后，三种方向如何排列？</h2>
+
+<p>把三个方向标成三种颜色，每个三角形上三种颜色各出现一次，整个晶格仍有大量合法着色。对于充分大的有限周期系统，我们得到了降温极限中的有效配分函数和着色概率，其中省略了所有着色共有的因子。</p>
+
+<div style="overflow-x:auto;font-size:clamp(0.82rem,4vw,1em)">\[
+\begin{aligned}
+ Z_{\mathrm{OBD}}&=\sum_{[c]} I_c,\\
+ I_c&=\int_{\mathcal V_c^0}e^{-W_c(v)}\,\mathrm d v,\\
+ \mathbb P_{0,L}([c])&=\frac{I_c}{Z_{\mathrm{OBD}}}.
+\end{aligned}
+\]</div>
+
+<p>这里的 \([c]\) 把整体颜色置换等价的着色归为一类。积分给出每种着色附近的面外软模贡献，其中已计入面内涨落的影响。</p>
+
+<details style="margin-bottom:1.25em">
+  <summary style="cursor:pointer;font-weight:600;margin-bottom:0.5em">四阶能量与积分空间</summary>
+  <p>用 \(d_{c_i}\) 表示格点 \(i\) 的颜色对应的平面单位向量，\(\tau_{c_i}\) 为它在平面内逆时针旋转 90° 后的切向量。</p>
+<div style="overflow-x:auto;font-size:clamp(0.82rem,4vw,1em)">\[
+\begin{aligned}
+ W_c(v)&=\frac12\min_{u\perp\mathbf 1}\sum_f |F_f|^2,\\
+ F_f&=\sum_{i\in f}\left(\tau_{c_i}u_i-\tfrac12 d_{c_i}v_i^2\right).
+\end{aligned}
+\]</div>
+  <p>面外软模 \(v\) 在每个三角形上的和为零。积分空间 \(\mathcal V_c^0\) 还要求 \(v\) 与整体倾斜方向 \(v_i=a\cdot d_{c_i}\) 正交，其中 \(a\in\mathbb R^2\)。面内角变量 \(u\) 已去掉整体转动。</p>
+</details>
+
+<p>先降温再取热力学极限，我们还得到每自旋比热 \(11k_B/12\)。</p>
+
+<p><strong>留给 Part II 的问题</strong>是这些权重能否进一步选出 \(\sqrt{3}\times\sqrt{3}\) 磁长程序。</p>
+</div>
