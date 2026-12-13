@@ -17,9 +17,13 @@ redirect_from:
 Department of Physics, Tsinghua University, Beijing 100084, China<br>
 Email: [lin-ty21@mails.tsinghua.edu.cn](mailto:lin-ty21@mails.tsinghua.edu.cn)
 
+Upcoming appointment
+======
+* **Postdoctoral Researcher**, [Chen-Ning Yang Institute for Advanced Study](https://www.ias.tsinghua.edu.cn/en/), Tsinghua University, starting in 2027
+
 Education
 ======
-* **Ph.D. in Physics (Condensed Matter Theory)**, Department of Physics, Tsinghua University, 2021 – 2026.12 (expected), advised by Prof. Guang-Ming Zhang
+* **Ph.D. in Physics (Condensed Matter Theory)**, Department of Physics, Tsinghua University, 2021 – 2026, advised by Prof. Guang-Ming Zhang
 * **B.S. in Physics, Top-notch Undergraduate Program**, Department of Physics, Nanjing University, 2017 – 2021
 * **Exchange Student**, Department of Physics, University of California, Berkeley, 2019.8 – 2019.12
 * **Middle & High School, Gifted Education Program**, Northeast Yucai School, Shenyang, 2012.9 – 2017.6

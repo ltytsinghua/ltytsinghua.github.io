@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Tong-Yu Lin"
 title_separator          : "-"
 name                     : &name "Tong-Yu Lin"
-description              : &description "Academic homepage of Tong-Yu Lin, PhD candidate in condensed matter theory at Tsinghua University."   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Tong-Yu Lin holds a PhD in physics from Tsinghua University and will join its Chen-Ning Yang Institute for Advanced Study as a postdoctoral researcher in 2027."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://ltytsinghua.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -27,8 +27,8 @@ author:
   name             : "Tong-Yu Lin"
   name_zh          : "林桐羽"
   pronouns         : # example: "she/her"
-  bio              : "PhD candidate in condensed matter theory."
-  bio_zh           : "凝聚态理论方向博士生。"
+  bio              : "PhD in physics. Incoming postdoc at the Chen-Ning Yang Institute for Advanced Study in 2027."
+  bio_zh           : "凝聚态理论博士，2027 年将赴清华大学杨振宁高等研究院做博士后。"
   location         : "Beijing, China"
   location_zh      : "中国·北京"
   employer         : "Tsinghua University"

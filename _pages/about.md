@@ -10,10 +10,13 @@ redirect_from:
   - /about.html
 ---
 
-I am a fifth-year PhD candidate in the Department of Physics at Tsinghua University.
-My research interests include tensor networks, statistical mechanics, vortices in
-unconventional superconductivity, and frustrated magnetism; looking ahead, I am interested
-in Physics for AI and AI for Science.
+I received my PhD in physics from Tsinghua University, where I studied condensed matter theory.
+In 2027, I will join the [Chen-Ning Yang Institute for Advanced Study](https://www.ias.tsinghua.edu.cn/en/)
+at Tsinghua as a postdoctoral researcher.
+
+My research focuses on tensor networks, statistical mechanics, frustrated magnetism,
+and vortices in unconventional superconductors. I am also interested in how physics
+and AI can inform each other.
 
 ## Research interests
 
