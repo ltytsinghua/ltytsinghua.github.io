@@ -17,6 +17,9 @@ main:
   - title: "Teaching"
     url: /teaching/
 
+  - title: "Courses"
+    url: /courses/
+
   - title: "CV"
     url: /cv/
 
@@ -39,6 +42,9 @@ main_zh:
 
   - title: "教学"
     url: /zh/teaching/
+
+  - title: "开课安排"
+    url: /zh/courses/
 
   - title: "简历"
     url: /zh/cv/
