@@ -14,12 +14,6 @@ main:
   - title: "Talks"
     url: /talks/
 
-  - title: "Teaching"
-    url: /teaching/
-
-  - title: "Courses"
-    url: /courses/
-
   - title: "CV"
     url: /cv/
 
@@ -32,6 +26,12 @@ main:
   - title: "Blog"
     url: /blog/
 
+  - title: "Teaching"
+    url: /teaching/
+
+  - title: "Courses"
+    url: /courses/
+
 # Chinese navigation (used on /zh/ pages)
 main_zh:
   - title: "发表"
@@ -39,12 +39,6 @@ main_zh:
 
   - title: "报告"
     url: /zh/talks/
-
-  - title: "教学"
-    url: /zh/teaching/
-
-  - title: "开课安排"
-    url: /zh/courses/
 
   - title: "简历"
     url: /zh/cv/
@@ -57,3 +51,9 @@ main_zh:
 
   - title: "博客"
     url: /zh/blog/
+
+  - title: "教学"
+    url: /zh/teaching/
+
+  - title: "开课安排"
+    url: /zh/courses/
