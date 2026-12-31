@@ -41,7 +41,7 @@
         {% if post.collection == 'teaching' %}
           <p> {{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif post.collection == 'publications' %}
-          {% if post.authors %}<p>{{ post.authors }}{% if post.role %} &nbsp;<i>({% if page.lang == 'zh' %}{% case post.role %}{% when 'First author' %}第一作者{% when 'Co-first author' %}共同第一作者{% else %}{{ post.role }}{% endcase %}{% else %}{{ post.role }}{% endif %})</i>{% endif %}</p>{% endif %}
+          {% if post.authors %}<p>{{ post.authors }}{% if post.role %} &nbsp;<i>({% if page.lang == 'zh' %}{% case post.role %}{% when 'First author' %}第一作者{% when 'Co-first author' %}共同第一作者{% when 'Second author' %}第二作者{% else %}{{ post.role }}{% endcase %}{% else %}{{ post.role }}{% endif %})</i>{% endif %}</p>{% endif %}
           {% if post.hide_meta == true %}
           <p><i>{% if page.lang == 'zh' %}{% case post.venue %}{% when 'Submitted to Physical Review Letters' %}已投稿至 Physical Review Letters{% when 'In preparation' %}撰写中{% else %}{{ post.venue }}{% endcase %}{% else %}{{ post.venue }}{% endif %}</i></p>
           {% elsif post.journal_ref %}
