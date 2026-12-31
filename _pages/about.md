@@ -18,6 +18,11 @@ My research focuses on tensor networks, statistical mechanics, frustrated magnet
 and vortices in unconventional superconductors. I am also interested in how physics
 and AI can inform each other.
 
+I sometimes joke that I’m one of the last of the pencil-and-paper physicists.
+I care about how we teach and share mathematics and physics in the age of AI,
+and how new technologies shape the way we learn and grow. I hope we can inspire
+and learn from one another.
+
 ## Research interests
 
 **Current**
