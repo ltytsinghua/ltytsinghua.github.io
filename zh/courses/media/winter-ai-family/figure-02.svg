@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="学生与 AI 的提示式对话" viewBox="0 0 360 210" fill="none" stroke="#173862" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif">
- <path d="M23 16H270Q283 16 283 29V76Q283 89 270 89H52L33 103V89H23Q10 89 10 76V29Q10 16 23 16Z" fill="#e8efff" stroke="#84a5f1" stroke-width="2"/>
- <text x="27" y="44" font-size="17" text-anchor="start" fill="#2057d9" stroke="none">学生</text><text x="27" y="72" font-size="18" text-anchor="start" fill="#173862" stroke="none">只给一条提示，先别展开。</text>
- <path d="M88 111H338Q350 111 350 123V169Q350 181 338 181H328V196L309 181H88Q76 181 76 169V123Q76 111 88 111Z" fill="#fff3cd" stroke="#ecb44d" stroke-width="2"/>
- <text x="93" y="138" font-size="17" text-anchor="start" fill="#965118" stroke="none">AI</text><text x="93" y="164" font-size="18" text-anchor="start" fill="#173862" stroke="none">试着把 x 换成 0，再验算。</text>
-</svg>
